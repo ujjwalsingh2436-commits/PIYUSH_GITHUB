@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Attendance System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">K</div>
+
+            <div>
+                <h2>KIET</h2>
+                <span>Attendance Portal</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#" class="active">
+                <span>▣</span>
+                Dashboard
+            </a>
+
+            <a href="#">
+                <span>◉</span>
+                Students
+            </a>
+
+            <a href="#">
+                <span>✓</span>
+                Attendance
+            </a>
+
+            <a href="#">
+                <span>▤</span>
+                Reports
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Faculty Portal</p>
+            <small>Academic Year 2026–27</small>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+
+            <div>
+                <p class="welcome">WELCOME BACK</p>
+                <h1>Attendance Dashboard</h1>
+                <p class="subtitle">
+                    Manage and monitor student attendance
+                </p>
+            </div>
+
+            <div class="faculty">
+                <div class="avatar">RS</div>
+
+                <div>
+                    <strong>Dr. Rahul Sharma</strong>
+                    <span>Faculty Member</span>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">👥</div>
+
+                <div>
+                    <p>Total Students</p>
+                    <h2 id="totalStudents">0</h2>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+
+                <div>
+                    <p>Present Today</p>
+                    <h2 id="presentCount">0</h2>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon red">!</div>
+
+                <div>
+                    <p>Absent Today</p>
+                    <h2 id="absentCount">0</h2>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon purple">%</div>
+
+                <div>
+                    <p>Attendance Rate</p>
+                    <h2 id="attendanceRate">0%</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Main Panel -->
+        <section class="content-card">
+
+            <div class="card-header">
+
+                <div>
+                    <h2>Student Attendance</h2>
+
+                    <p>
+                        Mark attendance for today's class
+                    </p>
+                </div>
+
+                <div class="date">
+                    <span>Today</span>
+                    <strong id="today"></strong>
+                </div>
+
+            </div>
+
+
+            <!-- Add Student -->
+            <div class="add-student">
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name">
+
+                <button onclick="addStudent()">
+                    + Add Student
+                </button>
+
+            </div>
+
+
+            <!-- Student Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                    <tr>
+                        <th>#</th>
+                        <th>Student Name</th>
+                        <th>Attendance Status</th>
+                        <th>Actions</th>
+                    </tr>
+
+                    </thead>
+
+                    <tbody id="studentList">
+
+                    </tbody>
+
+                </table>
+
+                <div id="emptyMessage" class="empty">
+                    <div>👤</div>
+                    <h3>No students added</h3>
+                    <p>Add a student to start taking attendance.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <span>© 2026 KIET Attendance Management System</span>
+            <span>Faculty Dashboard</span>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
